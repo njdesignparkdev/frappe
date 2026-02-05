@@ -71,8 +71,7 @@ services:
     depends_on:
       - backend
       - websocket
-    ports:
-      - ${HTTP_PUBLISH_PORT:-8080}:8080
+    
 
   websocket:
     <<: [*depends_on_configurator, *customizable_image]
